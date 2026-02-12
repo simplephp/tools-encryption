@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Design System Theme Variables
+ *
+ * CSS custom properties for light and dark themes.
+ * These variables enable runtime theme switching and are referenced
+ * throughout the application for consistent theming.
+ */
+
+/* Light Theme (default) */
+:root {
+  /* Font */
+  --font-family-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', Inter, system-ui, -apple-system, sans-serif;
+
+  /* Neutral Colors */
+  --light-neutral-50: #f8fafc;
+  --light-neutral-100: #f1f5f9;
+  --light-neutral-200: #e2e8f0;
+  --light-neutral-300: #cbd5e1;
+  --light-neutral-400: #94a3b8;
+  --light-neutral-500: #64748b;
+  --light-neutral-600: #475569;
+  --light-neutral-700: #334155;
+  --light-neutral-800: #1e293b;
+  --light-neutral-900: #0f172a;
+
+  /* Primary (Blue) */
+  --light-primary-50: #eff6ff;
+  --light-primary-100: #dbeafe;
+  --light-primary-200: #bfdbfe;
+  --light-primary-300: #93c5fd;
+  --light-primary-400: #60a5fa;
+  --light-primary-500: #3b82f6;
+  --light-primary-600: #2563eb;
+  --light-primary-700: #1d4ed8;
+  --light-primary-800: #1e40af;
+  --light-primary-900: #1e3a8a;
+
+  /* Success (Emerald) */
+  --light-success-50: #ecfdf5;
+  --light-success-100: #d1fae5;
+  --light-success-200: #a7f3d0;
+  --light-success-300: #6ee7b7;
+  --light-success-400: #34d399;
+  --light-success-500: #10b981;
+  --light-success-600: #059669;
+  --light-success-700: #047857;
+  --light-success-800: #065f46;
+  --light-success-900: #064e3b;
+
+  /* Warning (Amber) */
+  --light-warning-50: #fffbeb;
+  --light-warning-100: #fef3c7;
+  --light-warning-200: #fde68a;
+  --light-warning-300: #fcd34d;
+  --light-warning-400: #fbbf24;
+  --light-warning-500: #f59e0b;
+  --light-warning-600: #d97706;
+  --light-warning-700: #b45309;
+  --light-warning-800: #92400e;
+  --light-warning-900: #78350f;
+
+  /* Error (Red) */
+  --light-error-50: #fef2f2;
+  --light-error-100: #fee2e2;
+  --light-error-200: #fecaca;
+  --light-error-300: #fca5a5;
+  --light-error-400: #f87171;
+  --light-error-500: #ef4444;
+  --light-error-600: #dc2626;
+  --light-error-700: #b91c1c;
+  --light-error-800: #991b1b;
+  --light-error-900: #7f1d1d;
+
+  /* Theme Tokens - Light */
+  --color-background: var(--light-neutral-50);
+  --color-surface: #ffffff;
+  --color-text-primary: var(--light-neutral-900);
+  --color-text-secondary: var(--light-neutral-500);
+  --color-border: var(--light-neutral-200);
+  --color-primary: var(--light-primary-500);
+  --color-primary-hover: var(--light-primary-600);
+  --color-success: var(--light-success-500);
+  --color-warning: var(--light-warning-500);
+  --color-error: var(--light-error-500);
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+  --spacing-3xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* Dark Theme */
+.dark {
+  /* Dark Theme Colors - matching the light theme scale but darker for dark mode */
+  --dark-neutral-50: #0f172a;
+  --dark-neutral-100: #1e293b;
+  --dark-neutral-200: #334155;
+  --dark-neutral-300: #475569;
+  --dark-neutral-400: #64748b;
+  --dark-neutral-500: #94a3b8;
+  --dark-neutral-600: #cbd5e1;
+  --dark-neutral-700: #e2e8f0;
+  --dark-neutral-800: #f1f5f9;
+  --dark-neutral-900: #f8fafc;
+
+  /* Primary (Blue) - adjusted for dark mode */
+  --dark-primary-50: #1e3a8a;
+  --dark-primary-100: #1e40af;
+  --dark-primary-200: #1d4ed8;
+  --dark-primary-300: #2563eb;
+  --dark-primary-400: #3b82f6;
+  --dark-primary-500: #60a5fa;
+  --dark-primary-600: #93c5fd;
+  --dark-primary-700: #bfdbfe;
+  --dark-primary-800: #dbeafe;
+  --dark-primary-900: #eff6ff;
+
+  /* Success (Emerald) - adjusted for dark mode */
+  --dark-success-50: #064e3b;
+  --dark-success-100: #065f46;
+  --dark-success-200: #047857;
+  --dark-success-300: #059669;
+  --dark-success-400: #10b981;
+  --dark-success-500: #34d399;
+  --dark-success-600: #6ee7b7;
+  --dark-success-700: #a7f3d0;
+  --dark-success-800: #d1fae5;
+  --dark-success-900: #ecfdf5;
+
+  /* Warning (Amber) - adjusted for dark mode */
+  --dark-warning-50: #78350f;
+  --dark-warning-100: #92400e;
+  --dark-warning-200: #b45309;
+  --dark-warning-300: #d97706;
+  --dark-warning-400: #f59e0b;
+  --dark-warning-500: #fbbf24;
+  --dark-warning-600: #fcd34d;
+  --dark-warning-700: #fef3c7;
+  --dark-warning-800: #fffbeb;
+  --dark-warning-900: #fffbeb;
+
+  /* Error (Red) - adjusted for dark mode */
+  --dark-error-50: #7f1d1d;
+  --dark-error-100: #991b1b;
+  --dark-error-200: #b91c1c;
+  --dark-error-300: #dc2626;
+  --dark-error-400: #ef4444;
+  --dark-error-500: #f87171;
+  --dark-error-600: #fca5a5;
+  --dark-error-700: #fecaca;
+  --dark-error-800: #fee2e2;
+  --dark-error-900: #fef2f2;
+
+  /* Theme Tokens - Dark */
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-border: #334155;
+  --color-primary: #60a5fa;
+  --color-primary-hover: #93c5fd;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+}
+
+/* Base styles */
+:root {
+  font-family: var(--font-family-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* System dark mode preference (fallback if no manual theme set) */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --color-background: #0f172a;
+    --color-surface: #1e293b;
+    --color-text-primary: #f1f5f9;
+    --color-text-secondary: #94a3b8;
+    --color-border: #334155;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-primary);
+}
